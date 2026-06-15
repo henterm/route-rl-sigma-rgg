@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Виртуальные окружения ---
+.venv/
+venv/
+env/.python-version
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Обученные модели и логи (хранить вне git: Drive / Git LFS) ---
+*.zip
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+logs/
+tb_logs/
+wandb/
+
+# --- Данные (Intel Lab WSN и пр.) ---
+data/
+*.csv
+*.txt
+!requirements.txt
+
+# --- ОС / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
